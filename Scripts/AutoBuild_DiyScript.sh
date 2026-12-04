@@ -144,6 +144,8 @@ EOF
 			case "${CONFIG_FILE}" in
 			x86_64)
 				AddPackage maofan huladabang luci-theme-maofan main
+				AddPackage aurora-theme eamonxg luci-theme-aurora main
+				AddPackage aurora-config eamonxg luci-app-aurora-config main
 				AddPackage qosmate hudra0 qosmate main
 				AddPackage qosmate hudra0 luci-app-qosmate main
 				
