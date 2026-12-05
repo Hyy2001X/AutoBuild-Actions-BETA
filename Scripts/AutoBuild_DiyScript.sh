@@ -166,9 +166,9 @@ EOF
 				rm -rf feeds/luci/applications/luci-app-daed
 				cp -a /tmp/packages/net/daed feeds/packages/net/daed
 				cp -a /tmp/luci/applications/luci-app-daed feeds/luci/applications/luci-app-daed
-				#cd package/dae
-				#git checkout e7040afc92a3bff4b9e4fca381e7e14a7be1b75e
-				#cd -
+				
+				rm -rf feeds/luci/themes/luci-theme-argon
+				AddPackage argonv3 jerrykuku luci-theme-argon master
 				
 				sed -i 's/^local excluded_domain = {.*/local excluded_domain = {}/' package/passwall/openwrt-passwall/luci-app-passwall/root/usr/share/passwall/rule_update.lua
 				
