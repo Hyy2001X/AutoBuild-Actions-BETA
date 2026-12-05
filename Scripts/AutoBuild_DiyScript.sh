@@ -144,8 +144,6 @@ EOF
 			case "${CONFIG_FILE}" in
 			x86_64)
 				AddPackage maofan huladabang luci-theme-maofan main
-				AddPackage aurora eamonxg luci-theme-aurora main
-				AddPackage aurora eamonxg luci-app-aurora-config main
 				AddPackage qosmate hudra0 qosmate main
 				AddPackage qosmate hudra0 luci-app-qosmate main
 				
@@ -157,6 +155,9 @@ EOF
 				
 				AddPackage passwall Openwrt-Passwall openwrt-passwall main
 			    AddPackage passwall Openwrt-Passwall openwrt-passwall-packages main
+				
+				AddPackage aurora eamonxg luci-theme-aurora master
+				AddPackage aurora eamonxg luci-app-aurora-config master
 				
 				git clone https://github.com/immortalwrt/packages /tmp/packages
 				git clone https://github.com/immortalwrt/luci /tmp/luci
